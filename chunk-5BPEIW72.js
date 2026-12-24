@@ -1,0 +1,1 @@
+function n(){let e=document.documentElement,t=document.querySelector(".foot");e.classList.add("fixed-footer");let o=()=>{let s=t.getBoundingClientRect().height;s>0&&e.style.setProperty("--footer-height",s+"px")},r=new ResizeObserver(o);return r.observe(t),o(),()=>{r.disconnect(),e.classList.remove("fixed-footer"),e.style.removeProperty("--footer-height")}}export{n as a};
